@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Predicate tests (JUnit)" type="JUnit" factoryName="JUnit">
+    <module name="modern-java-recipes.test" />
+    <option name="MAIN_CLASS_NAME" value="com.kolyanrayman.chapter02.Recipe0203Predicate" />
+    <option name="TEST_OBJECT" value="class" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
